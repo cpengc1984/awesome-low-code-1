@@ -39,3 +39,4 @@
 - [Steedos Platform](https://github.com/steedos/steedos-platform/?from=github): Steedos Platform is an open source management software development tool designed to help enterprises innovate, expand, and integrate business systems through its powerful agility, flexibility, and openness. Based on this platform, you can quickly create intelligent and mobile enterprise applications.
 - [Odoo Studio](https://github.com/odoo/odoo): Become the developer with Odoo Studio and build your own customized applications.
 - [Frappe](https://github.com/frappe/frappe): Low Code Open Source Framework in Python and JS.
+- [Oinone](https://github.com/oinone/oinone-pamirs): AI-native, 100% metadata/model-driven low-code framework where AI and developers collaborate on a shared metadata model. Built for complex enterprise scenarios, deep customization, and self-hosting. Open source (Java backend + TypeScript frontend).
